@@ -944,5 +944,48 @@
    "wrong.host.badssl.com": "invalid",
    "self-signed.badssl.com": "invalid"
   }
+ },
+ {
+  "date": "2026-12-12",
+  "days_left": {
+   "auroxhost.com": 58.7,
+   "www.auroxhost.com": 58.7,
+   "paystack.com": 48.9,
+   "flutterwave.com": 46.1,
+   "moniepoint.com": 89.7,
+   "kuda.com": 72.9,
+   "opayweb.com": 118.1,
+   "jumia.com.ng": 17.3,
+   "nairaland.com": 62.7,
+   "konga.com": 52.1,
+   "cbn.gov.ng": 57.5,
+   "jamb.gov.ng": 90.1,
+   "nimc.gov.ng": 78.1,
+   "github.com": 46.1,
+   "cloudflare.com": 51.1,
+   "expired.badssl.com": -4261.9,
+   "wrong.host.badssl.com": 78.9,
+   "self-signed.badssl.com": 726.0
+  },
+  "status": {
+   "auroxhost.com": "ok",
+   "www.auroxhost.com": "ok",
+   "paystack.com": "ok",
+   "flutterwave.com": "ok",
+   "moniepoint.com": "ok",
+   "kuda.com": "ok",
+   "opayweb.com": "ok",
+   "jumia.com.ng": "warn",
+   "nairaland.com": "ok",
+   "konga.com": "ok",
+   "cbn.gov.ng": "ok",
+   "jamb.gov.ng": "ok",
+   "nimc.gov.ng": "ok",
+   "github.com": "ok",
+   "cloudflare.com": "ok",
+   "expired.badssl.com": "expired",
+   "wrong.host.badssl.com": "invalid",
+   "self-signed.badssl.com": "invalid"
+  }
  }
 ]
